@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Star Computer Online</title>
+	<link href="favicon.ico" rel="icon" type="image/x-icon" />
+	<link href="styles.css" rel="stylesheet" />
+	<style type="text/css">body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #1f2833;
+            color: #c5c6c7;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: #0b0c10;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+
+        header img {
+            height: 50px;
+        }
+
+        .header-buttons a {
+            background-color: #45a29e;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            margin-left: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+		
+		.header-buttons a:hover {
+            background-color: #ffffff;
+			color: black;
+        }
+
+
+        .section {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        #section1 {
+        background-image: url('netcon.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        color: #ffffff; /* Adjusted for readability on the image */
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Adds shadow for text readability */
+		}
+
+		#section1 h1 {
+        font-size: 3em;
+        margin-bottom: 20px;
+        color: #f2f2f2; /* Ensuring title contrast against the background */
+		}
+
+		#section1 p {
+        font-size: 1.2em;
+        max-width: 800px;
+        margin: 0 auto;
+        line-height: 1.6;
+		}
+
+        #section2 {
+            background-color: #0b0c10;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px;
+        }
+
+        #section2 div {
+            max-width: 800px;
+            text-align: left;
+            display: flex;
+            align-items: center;
+        }
+
+        #section2 img {
+            width: 100px;
+            margin-right: 20px;
+        }
+
+        #section3 {
+            background-color: #66fcf1;
+            color: #0b0c10;
+        }
+		
+		.product-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 30px;
+		}
+
+		.product-button {
+        display: inline-block;
+        border: none;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: transform 0.3s ease;
+		}
+
+		.product-button img {
+        width: 100%;
+        height: auto;
+        max-width: 500px; /* Adjust the max width as needed */
+        border-radius: 15px;
+        object-fit: cover;
+        display: block;
+		}
+
+		.product-button:hover {
+        transform: scale(1.05);
+		}
+
+        h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        p {
+            font-size: 1.2em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #0b0c10;
+            color: #c5c6c7;
+        }
+
+        /* Responsive adjustments */
+        @media only screen and (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            p {
+                font-size: 1em;
+            }
+			
+			#section1 h1 {
+            font-size: 2em;
+			}
+
+			#section1 p {
+            font-size: 1em;
+			}
+
+            #section2 {
+                flex-direction: column;
+                text-align: center;
+				padding: 30px 20px;
+            }
+
+            #section2 img {
+                margin-bottom: 20px;
+                margin-right: 0;
+				width: 80px;
+            }
+			
+			#section2 div {
+			text-align: center; /* Pastikan text juga center di mobile */
+			}
+        }
+	</style>
+</head>
+<body>
+<header><img alt="Company Logo" src="LOGO_STAR_256X256_NEW_LOGO.png" />
+<div class="header-buttons"><a href="https://wa.me/+6281290792657">WhatsApp</a> <a href="mailto:starcomp.solution@gmail.com">Email</a></div>
+</header>
+
+<div class="section" id="section1">
+<div>
+<h1>Who we are</h1>
+
+<p>Indonesia, a vast country, faces challenges in distributing internet infrastructure equally across its regions. To address the growing demand for IT equipment, especially in connectivity, we align with the <b>Indonesia Digital Road Map 2021-2024 (Press Release No.240/HM/KOMINFO/07/2021)</b>.</p>
+&nbsp;
+
+<p>The government has already deployed 342,000 kilometers of fiber optic cables, forming the backbone of ICT connectivity. As Indonesia continues to expand this infrastructure, particularly to remote and underdeveloped areas, our company, established in 2021, is committed to providing strong network infrastructure support.</p>
+</div>
+</div>
+
+<div class="section" id="section2">
+<div><img alt="Vision Icon" src="vis.png" />
+<div>
+<h1>Our Vision &amp; Mission</h1>
+
+<p><strong>Vision:</strong> Empowering Technology for People</p>
+
+<p><strong>Mission:</strong> Building accessible, innovative technology that transforms how people connect.</p>
+</div>
+</div>
+</div>
+
+<div class="section" id="section3">
+<div>
+<h1>Our Product</h1>
+
+<p>Explore our cutting-edge products designed to enhance the way you live and work in a digital world.</p>
+
+<div class="product-buttons"><a class="product-button" href="#unifi"><img alt="UNIFI" src="Ubiquiti.png" /> </a> <a class="product-button" href="#tplink"> <img alt="TP-LINK" src="tplink.png" /> </a></div>
+</div>
+</div>
+
+<footer>
+<p>Star Computer Online &ndash; &copy; PT. Semesta Teknologi Andalan &ndash; 2021. All Rights Reserved</p>
+</footer>
+</body>
+</html>
