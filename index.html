@@ -260,19 +260,29 @@
 
     buttons.forEach(button => {
         button.addEventListener('click', function(e) {
-            // Kita bisa pakai preventDefault jika tidak ingin page 'melompat' ke anchor
-            // e.preventDefault(); 
-            
+            // Mengambil elemen gambar di dalam tombol yang diklik
+            const imgElement = this.querySelector('img');
             const target = this.getAttribute('href');
 
             if (target === '#unifi') {
-                // Nuansa warna UniFi (Biru khas Ubiquiti)
+                // 1. Ubah Background Section 3 ke Biru UniFi
                 section3.style.backgroundColor = '#0559C9';
                 section3.style.color = '#ffffff';
+                
+                // 2. Ubah Asset Image ke versi putih (Ubiquiti-w.png)
+                if (imgElement) {
+                    imgElement.src = 'Ubiquiti-w.png';
+                }
             } else if (target === '#tplink') {
-                // Warna asal / Default Anda
+                // 1. Kembalikan Background ke warna default (#66fcf1)
                 section3.style.backgroundColor = '#66fcf1';
                 section3.style.color = '#0b0c10';
+                
+                // 2. Pastikan gambar UniFi kembali ke versi original jika sebelumnya sudah diklik
+                const unifiImg = document.querySelector('a[href="#unifi"] img');
+                if (unifiImg) {
+                    unifiImg.src = 'Ubiquiti.png';
+                }
             }
         });
     });
