@@ -101,6 +101,7 @@
         #section3 {
             background-color: #66fcf1;
             color: #0b0c10;
+			transition: background-color 0.5s ease, color 0.5s ease;
         }
 		
 		.product-buttons {
@@ -180,6 +181,35 @@
 			#section2 div {
 			text-align: center; /* Pastikan text juga center di mobile */
 			}
+			
+			header { display: flex; justify-content: space-between; align-items: center; padding: 20px; background-color: #0b0c10; position: fixed; width: 100%; top: 0; z-index: 100; }
+        header img { height: 50px; }
+        .header-buttons a { background-color: #45a29e; color: white; padding: 8px 15px; text-decoration: none; margin-left: 10px; border-radius: 5px; font-weight: bold; transition: background-color 0.3s ease; }
+		.header-buttons a:hover { background-color: #ffffff; color: black; }
+        .section { height: 100vh; display: flex; justify-content: center; align-items: center; text-align: center; padding: 20px; box-sizing: border-box; }
+        #section1 { background-image: url('netcon.jpg'); background-repeat: no-repeat; background-size: cover; background-position: center; position: relative; color: #ffffff; text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); }
+		#section1 h1 { font-size: 3em; margin-bottom: 20px; color: #f2f2f2; }
+		#section1 p { font-size: 1.2em; max-width: 800px; margin: 0 auto; line-height: 1.6; }
+        #section2 { background-color: #0b0c10; display: flex; justify-content: center; align-items: center; padding: 50px; }
+        #section2 div { max-width: 800px; text-align: left; display: flex; align-items: center; }
+        #section2 img { width: 100px; margin-right: 20px; }
+		.product-buttons { display: flex; justify-content: center; gap: 20px; margin-top: 30px; }
+		.product-button { display: inline-block; border: none; border-radius: 15px; overflow: hidden; transition: transform 0.3s ease; }
+		.product-button img { width: 100%; height: auto; max-width: 500px; border-radius: 15px; object-fit: cover; display: block; }
+		.product-button:hover { transform: scale(1.05); }
+        h1 { font-size: 3em; margin: 0; }
+        p { font-size: 1.2em; }
+        footer { text-align: center; padding: 10px; background-color: #0b0c10; color: #c5c6c7; }
+
+        @media only screen and (max-width: 600px) {
+            h1 { font-size: 2em; }
+            p { font-size: 1em; }
+			#section1 h1 { font-size: 2em; }
+			#section1 p { font-size: 1em; }
+            #section2 { flex-direction: column; text-align: center; padding: 30px 20px; }
+            #section2 img { margin-bottom: 20px; margin-right: 0; width: 80px; }
+			#section2 div { text-align: center; }
+        }
         }
 	</style>
 </head>
@@ -224,5 +254,28 @@
 <footer>
 <p>Star Computer Online &ndash; &copy; PT. Semesta Teknologi Andalan &ndash; 2021. All Rights Reserved</p>
 </footer>
+<script type="text/javascript">
+    const section3 = document.getElementById('section3');
+    const buttons = document.querySelectorAll('.product-button');
+
+    buttons.forEach(button => {
+        button.addEventListener('click', function(e) {
+            // Kita bisa pakai preventDefault jika tidak ingin page 'melompat' ke anchor
+            // e.preventDefault(); 
+            
+            const target = this.getAttribute('href');
+
+            if (target === '#unifi') {
+                // Nuansa warna UniFi (Biru khas Ubiquiti)
+                section3.style.backgroundColor = '#0559C9';
+                section3.style.color = '#ffffff';
+            } else if (target === '#tplink') {
+                // Warna asal / Default Anda
+                section3.style.backgroundColor = '#66fcf1';
+                section3.style.color = '#0b0c10';
+            }
+        });
+    });
+</script>
 </body>
 </html>
